@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+{% load static %}
+<header>
+    <img width='100' src="{% static 'img/1.jpeg' %} />
+</header>
+<head>
+    <meta charset="UTF-8">
+    <title>Список сотрудников</title>
+    <h2>Личные дела всех сотрудников</h2>
+    <h3>Список:</h3>
+    <style>
+        body {
+        justify-content: center;
+        flex-direction: column;
+        align-items: center;
+        front_size: 24px;
+        front-family: Tahoma;
+        }
+    </style>
+    <ul>
+        {% for b in all %}
+        <p>ИТ-cпециалист: {{forloop.counter}}</p>
+        <li>{{b}}</li>
+        <br>
+        {% endfor %}
+    </ul>
+</head>
+<body>
+
+</body>
+</html>
